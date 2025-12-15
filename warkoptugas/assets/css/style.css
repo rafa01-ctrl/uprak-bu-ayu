@@ -1,0 +1,205 @@
+/* --- General Styling --- */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    background-color: #fdfbf7;
+    color: #333;
+}
+
+.container {
+    width: 80%;
+    max-width: 1200px;
+    margin: auto;
+    overflow: hidden;
+    padding: 0 20px;
+}
+
+/* --- Header & Navigation --- */
+header {
+    background: #5D4037; /* Coklat Kopi */
+    color: #fff;
+    padding: 1rem 0;
+    border-bottom: #4E342E 3px solid;
+}
+
+header h1 {
+    float: left;
+    margin: 0;
+}
+
+header h1 a {
+    color: #fff;
+    text-decoration: none;
+    text-transform: uppercase;
+}
+
+header nav {
+    float: right;
+    margin-top: 10px;
+}
+
+header nav ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+header nav ul li {
+    display: inline;
+    margin-left: 20px;
+}
+
+header nav ul li a {
+    color: #fff;
+    text-decoration: none;
+    text-transform: uppercase;
+    font-size: 16px;
+}
+
+header nav ul li a:hover,
+header nav ul li a.active {
+    color: #fafafa; /* Kuning Emas */
+}
+
+/* --- Main Content --- */
+main {
+    padding: 20px 0;
+    min-height: 60vh;
+}
+
+/* --- Hero Section --- */
+.hero {
+    background-color: white; /* Mengubah background menjadi putih */
+    padding: 60px 0; /* Menambahkan jarak atas dan bawah agar tidak terlalu mepet */
+    text-align: center; /* Menyelaraskan teks ke tengah */
+}
+
+.hero h2 {
+    font-size: 3rem;
+    margin-bottom: 10px;
+}
+
+.hero p {
+    font-size: 1.2rem;
+    margin-bottom: 20px;
+}
+
+.cta-button {
+    display: inline-block;
+    background: #FFC107;
+    color: #333;
+    padding: 15px 30px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    text-transform: uppercase;
+    transition: background-color 0.3s ease;
+}
+
+.cta-button:hover {
+    background: #e0a800;
+    color: #000;
+}
+
+/* --- Sections --- */
+section h2 {
+    text-align: center;
+    margin-bottom: 40px;
+    font-size: 2.5rem;
+    color: #5D4037;
+}
+
+/* --- Featured Products & Menu Grid --- */
+.product-grid, .menu-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.product-card, .menu-item {
+    background: #fff;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    text-align: center;
+    padding: 15px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.product-card:hover, .menu-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+
+.product-card img, .menu-item img {
+    max-width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 5px;
+    margin-bottom: 15px;
+}
+
+.product-card h3, .menu-item h4 {
+    margin: 10px 0 5px;
+    font-size: 1.2rem;
+}
+
+.product-card p, .menu-item .harga {
+    font-size: 1.1rem;
+    font-weight: bold;
+    color: #D84315; /* Oranye Tua */
+}
+
+.menu-category {
+    border-bottom: 2px solid #FFC107;
+    padding-bottom: 10px;
+    margin-top: 40px;
+    margin-bottom: 20px;
+    color: #1f6dff;
+}
+
+/* --- Contact Page --- */
+.contact-info {
+    background: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    border-left: 5px solid #0077ff;
+}
+
+.contact-form {
+    background: #fff;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+.contact-form label {
+    display: block;
+    margin-bottom: 5px;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+/* --- Footer --- */
+footer {
+    background: #f8f8f8;
+    color: #fff;
+    text-align: center;
+    padding: 20px 0;
+    margin-top: 40px;
+}
+
+/* --- Utility --- */
+.clearfix::after {
+    content: "";
+    display: table;
+    clear: both;
+}
